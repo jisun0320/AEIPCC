@@ -13,7 +13,6 @@ Official website of AEIPCC 2027. It is a single-page site with no build step.
 
 ## Editing common settings
 Open `index.html` and search for `const CONFIG` near the bottom of the file. You can change these settings there:
-- `heroVideoId`: the YouTube video shown on the main screen.
 - `social.instagram` / `social.facebook`: links for the icons at the top right.
 - `applyFormUrl`: the application form link. If it is empty, the button opens a pre-filled email.
 - `dates`: the application, results, and concert dates used by the countdown.
