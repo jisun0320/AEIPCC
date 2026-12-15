@@ -17,4 +17,4 @@ Open `index.html` and search for `const CONFIG` near the bottom of the file. You
 - `applyFormUrl`: the online application form (Jotform) that every Apply button opens.
 - `dates`: the application, results, and concert dates used by the countdown.
 
-Contact: aeipcc.official@gmail.com
+Contact: info@aeipcc.com
